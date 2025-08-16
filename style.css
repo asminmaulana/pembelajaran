@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.login-container input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+}
+.login-container button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: #fda085;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.error-msg {
+    color: red;
+}
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 250px;
+    background: #ffb347;
+    padding: 20px;
+    color: white;
+}
+.sidebar button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #ff7e5f;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background: #fff3e6;
+}
+/* Umum */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+/* Login */
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.login-container input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.login-container button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: #fda085;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.error-msg {
+    color: red;
+}
+
+/* Dashboard */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 250px;
+    background: #ffb347;
+    padding: 20px;
+    color: white;
+}
+.sidebar button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #ff7e5f;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background: #fff3e6;
+}
+.section {
+    display: none;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+table, th, td {
+    border: 1px solid #aaa;
+}
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+input[type="text"], input[type="number"], input[type="file"] {
+    padding: 5px;
+    width: 90%;
+}
+button.small {
+    padding: 5px 10px;
+    font-size: 12px;
+}

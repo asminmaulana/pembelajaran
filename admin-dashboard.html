@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+    <div class="sidebar">
+        <button onclick="showSection('profil')">Profil</button>
+        <button onclick="showSection('database')">Database Siswa</button>
+        <button onclick="showSection('penugasan')">Penugasan</button>
+        <button onclick="showSection('penilaian')">Pengecekan Penugasan</button>
+        <button onclick="showSection('ulangan1')">Ulangan Harian 1</button>
+        <button onclick="showSection('ulangan2')">Ulangan Harian 2</button>
+        <button onclick="showSection('nilai')">Total Nilai</button>
+        <button onclick="logout()">Keluar</button>
+    </div>
+	
+    <div class="main-content" id="mainContent">
+        <h2>Selamat Datang, Admin</h2>
+        <div id="profil" class="section">
+            <h3>Profil Admin</h3>
+            <input type="file" id="fotoAdmin">
+            <button onclick="saveFotoAdmin()">Simpan Foto</button>
+            <div id="previewFoto"></div>
+        </div>
+        <div id="database" class="section">
+            <h3>Database Siswa</h3>
+            <input type="text" id="namaSiswa" placeholder="Nama">
+            <input type="text" id="usernameSiswa" placeholder="Username">
+            <input type="text" id="kelasSiswa" placeholder="Kelas">
+            <input type="text" id="passwordSiswa" placeholder="Password">
+            <button onclick="addSiswa()">Tambah Data</button>
+            <table id="tableSiswa">
+                <thead>
+                    <tr><th>Nama</th><th>Username</th><th>Kelas</th><th>Password</th><th>Aksi</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div id="penugasan" class="section">
+            <h3>Penugasan</h3>
+            <input type="text" id="namaTugas" placeholder="Nama Penugasan">
+            <button onclick="addTugas()">Tambah</button>
+            <table id="tableTugas">
+                <thead>
+                    <tr><th>No</th><th>Nama Tugas</th><th>Aksi</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+<div id="penilaian" class="section">
+    <h3>Pengecekan Penugasan Siswa</h3>
+    <table id="tablePenilaian">
+        <thead>
+            <tr><th>Nama Siswa</th><th>File Tugas</th><th>Nilai</th><th>Aksi</th></tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<div id="ulangan1" class="section">
+    <h3>Ulangan Harian 1</h3>
+    <input type="text" id="soalInput1" placeholder="Soal">
+    <input type="text" id="a1" placeholder="Pilihan A">
+    <input type="text" id="b1" placeholder="Pilihan B">
+    <input type="text" id="c1" placeholder="Pilihan C">
+    <input type="text" id="d1" placeholder="Pilihan D">
+    <input type="text" id="e1" placeholder="Pilihan E">
+    <input type="text" id="jawaban1" placeholder="Jawaban Benar (a/b/c/d/e)">
+    <input type="number" id="skor1" placeholder="Skor">
+    <button onclick="tambahSoalUH1()">Tambah Soal</button>
+    <table id="tableUH1">
+        <thead><tr><th>No</th><th>Soal</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>Jawaban</th><th>Skor</th><th>Aksi</th></tr></thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<div id="ulangan2" class="section">
+    <h3>Ulangan Harian 2</h3>
+    <input type="text" id="soalInput2" placeholder="Soal">
+    <input type="text" id="a2" placeholder="Pilihan A">
+    <input type="text" id="b2" placeholder="Pilihan B">
+    <input type="text" id="c2" placeholder="Pilihan C">
+    <input type="text" id="d2" placeholder="Pilihan D">
+    <input type="text" id="e2" placeholder="Pilihan E">
+    <input type="text" id="jawaban2" placeholder="Jawaban Benar (a/b/c/d/e)">
+    <input type="number" id="skor2" placeholder="Skor">
+    <button onclick="tambahSoalUH2()">Tambah Soal</button>
+    <table id="tableUH2">
+        <thead><tr><th>No</th><th>Soal</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>Jawaban</th><th>Skor</th><th>Aksi</th></tr></thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<div id="nilai" class="section">
+    <h3>Total Nilai Siswa</h3>
+    <button onclick="unduhCSV()">Unduh Nilai (CSV)</button>
+    <div id="listTotalNilai"></div>
+</div>
+</div>
+</div>
+<footer>
+      &copy; 2025 APLIKASI PEMBELAJARAN ASMIN MAULANA
+<footer>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>

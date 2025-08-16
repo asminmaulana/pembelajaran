@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Siswa - Aplikasi Pembelajaran Asmin Maulana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+    <div class="sidebar">
+        <button onclick="showSection('profil')">Profil</button>
+        <button onclick="showSection('penugasan')">Penugasan</button>
+        <button onclick="showSection('ulangan1')">Ulangan Harian 1</button>
+        <button onclick="showSection('ulangan2')">Ulangan Harian 2</button>
+        <button onclick="showSection('cekTugas')">Pengecekan Tugas</button>
+        <button onclick="logout()">Keluar</button>
+    </div>
+    <div class="main-content" id="mainContent">
+        <h2 id="welcomeSiswa">Selamat Datang, Siswa</h2>
+
+        <div id="profil" class="section">
+            <h3>Profil Siswa</h3>
+            <input type="file" id="fotoSiswa">
+            <button onclick="saveFotoSiswa()">Simpan Foto</button>
+            <div id="previewFotoSiswa"></div>
+        </div>
+
+        <div id="penugasan" class="section">
+            <h3>Penugasan</h3>
+            <input type="file" id="uploadTugas">
+            <button onclick="kirimTugas()">Kirim Tugas</button>
+            <div id="listTugasSiswa"></div>
+        </div>
+
+        <div id="ulangan1" class="section">
+            <h3>Ulangan Harian 1</h3>
+            <div id="soalUlangan1"></div>
+            <button onclick="simpanJawaban1()">Simpan Jawaban</button>
+        </div>
+
+        <div id="ulangan2" class="section">
+            <h3>Ulangan Harian 2</h3>
+            <div id="soalUlangan2"></div>
+            <button onclick="simpanJawaban2()">Simpan Jawaban</button>
+        </div>
+
+        <div id="cekTugas" class="section">
+            <h3>Pengecekan Tugas & Nilai</h3>
+            <div id="cekNilai"></div>
+        </div>
+    </div>
+</div>
+<footer>
+      &copy; 2025 APLIKASI PEMBELAJARAN ASMIN MAULANA
+<footer>
+<script src="siswa.js"></script>
+</body>
+</html>
